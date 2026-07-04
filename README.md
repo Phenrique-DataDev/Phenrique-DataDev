@@ -30,13 +30,6 @@ Trabalho principalmente com **SQL (ClickHouse e BigQuery)**, **Power BI**, **Loo
 
 ---
 
-## 📈 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Phenrique-DataDev&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Phenrique-DataDev&layout=compact&langs_count=7&theme=dark)
-
----
-
 ## 💼 Experiência
 
 **Analista de Dados** — *Suprema Gaming* | jan/2026 – presente
