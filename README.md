@@ -1,3 +1,11 @@
+<div align="center">
+
+<h3><code>pedro@github ~ $ whoami</code></h3>
+
+<img src="./wordmark.svg" width="858" alt="PEDRO" />
+
+</div>
+
 # Pedro Henrique Lopes 📊
 
 ```
