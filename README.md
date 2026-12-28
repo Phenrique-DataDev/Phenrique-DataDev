@@ -25,8 +25,8 @@ Também colaboro com o Party Pay, app de pedidos e divisão de conta em bares e 
 
 ## Tecnologias
 
-- **Dados:** SQL, Python, dbt, modelagem de dados, ClickHouse, Snowflake, BigQuery, Airflow, Dagster, Kafka (Amazon MSK), ClickPipes
-- **IA:** LLMs, RAG, agentes, LangChain, LangGraph, CrewAI, LlamaIndex, FastAPI, Claude Code
+- **Dados:** SQL, Python, dbt, modelagem de dados, ClickHouse, Snowflake, BigQuery, Databricks, Airflow, Dagster, Kafka (Amazon MSK), ClickPipes
+- **IA:** LLMs, RAG, agentes, LangChain, LangGraph, CrewAI, LlamaIndex, FastAPI, MCP, Claude Code
 - **Infraestrutura:** AWS, Docker, Terraform, Git, CI/CD
 - **BI:** Power BI, Looker, Metabase
 
@@ -46,4 +46,4 @@ ClickHouse Database Associate (2026) · Claude Code in Action, Anthropic (2026) 
 
 Main project: [Native-SDD](https://github.com/Phenrique-DataDev/Native-sdd), an open-source Spec-Driven Development framework for Claude Code, with 100+ published releases. Runs on Windows, Linux and macOS.
 
-Stack: SQL, Python, dbt, Snowflake, ClickHouse, BigQuery, Airflow, Dagster, Kafka (Amazon MSK), AWS, Docker, Terraform, LangChain, LangGraph, RAG, FastAPI, Claude Code.
+Stack: SQL, Python, dbt, Snowflake, ClickHouse, BigQuery, Databricks, Airflow, Dagster, Kafka (Amazon MSK), AWS, Docker, Terraform, LangChain, LangGraph, RAG, FastAPI, MCP, Claude Code.
