@@ -18,7 +18,7 @@ Trabalho com plataforma de dados e com IA aplicada a ela. Na Suprema Gaming, fui
 |---|---|---|
 | [Native-SDD](https://github.com/Phenrique-DataDev/Native-sdd) | Framework aberto de Spec-Driven Development para Claude Code, com mais de 100 versões publicadas. Roda em Windows, Linux e macOS. | PowerShell, Bash, GitHub Actions |
 | Finanças (privado, dados reais) | Pipeline de gastos e investimentos: OFX, CSV e Open Finance, deduplicação na reimportação e camada analítica em SQL. | Python, DuckDB, hledger |
-| Estudo de SDD (não publicado) | Comparação controlada de oito formas de conduzir um agente de código, com 1.240 execuções, feita com apoio de IA. Inclui os resultados desfavoráveis ao meu próprio framework. | Python, Docker, estatística |
+| Estudo de SDD (não publicado) | Comparação controlada de oito formas de conduzir um agente de código, com 1.240 execuções. Defini a pergunta, o escopo e as decisões; desenho detalhado, código, execução e análise feitos com agentes de IA. Inclui os resultados desfavoráveis ao meu próprio framework. | Python, Docker, estatística |
 | [setup-rustdesk](https://github.com/Phenrique-DataDev/setup-rustdesk) | Instala, configura e verifica acesso remoto no Windows, com testes no CI. | PowerShell, Bash |
 
 Também colaboro com o Party Pay, app de pedidos e divisão de conta em bares e eventos (projeto privado).
