@@ -7,7 +7,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/pedro-henrique-lopes-datadev) · [Portfólio](https://nativesdd.me) · [English](#english)
 
-Construo e evoluo plataformas de dados: da ingestão ao modelo, do teste ao painel. Também aplico IA a esse trabalho, para que pessoas e agentes consultem os dados com segurança. Trabalho em ambientes com milhões de linhas por dia, em que o dado precisa chegar rápido e certo.
+Construo e evoluo plataformas de dados: da ingestão ao modelo, do teste ao painel. Também aplico IA a esse trabalho, para facilitar a consulta aos dados com controle de acesso. Trabalho com milhões de linhas por dia, em que o dado precisa chegar rápido e certo.
 
 ## Projetos
 
@@ -38,10 +38,10 @@ Desenvolvo com Claude Code. Eu defino a especificação, os critérios de aceite
 
 ## English
 
-**Data Engineer | Analytics Engineer | Applied AI**
+**Data Engineer | Analytics Engineer | AI applied to data**
 
-I build and improve data platforms, from ingestion to models, from tests to dashboards. I also apply AI to that work, so that people and agents can query data safely. I work in environments with millions of rows per day, where data has to arrive fast and correct.
+I build and improve data platforms, from ingestion to models, from tests to dashboards. I also apply AI to that work, making data easier to query with proper access control. I work with millions of rows per day, where data has to be both fast and accurate.
 
 Main project: [Native-SDD](https://github.com/Phenrique-DataDev/Native-sdd), an open-source Spec-Driven Development framework for Claude Code, with 100+ published releases. Runs on Windows, Linux and macOS.
 
-Stack: SQL, Python, dbt, ClickHouse, BigQuery, Snowflake, Databricks, Airflow, Dagster, Kafka, AWS, Docker, Terraform, LangChain, LangGraph, RAG, FastAPI, MCP, Claude Code.
+Main stack: SQL, Python, dbt, ClickHouse, BigQuery, Snowflake, Databricks, Airflow, Dagster, Kafka, AWS, Docker, Terraform, LangChain, LangGraph, RAG, FastAPI, MCP, Claude Code.
